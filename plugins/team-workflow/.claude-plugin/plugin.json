@@ -1,0 +1,11 @@
+{
+  "name": "team-workflow",
+  "description": "Team process for AI-assisted development: strict merge request review, safe production access, human writing style.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jiordi Kengne",
+    "url": "https://github.com/jiordiviera"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/jiordiviera/laravel-team-skills"
+}

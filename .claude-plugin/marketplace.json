@@ -1,0 +1,37 @@
+{
+  "name": "laravel-team-skills",
+  "owner": {
+    "name": "Jiordi Kengne",
+    "url": "https://github.com/jiordiviera"
+  },
+  "metadata": {
+    "description": "Claude Code skills for Laravel teams: CI speed, security, payments, safe AI-assisted workflow.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "laravel-ci",
+      "source": "./plugins/laravel-ci",
+      "description": "Faster and more reliable Laravel test suites in CI: boot trimming, seed once per worker, sharding, coverage merge, test database preparation.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "laravel-security",
+      "source": "./plugins/laravel-security",
+      "description": "Security patterns for Laravel apps: outbound HTTP (SSRF) guard, webhook authentication, APP_KEY rotation, incident response.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "payments-patterns",
+      "source": "./plugins/payments-patterns",
+      "description": "Patterns for payment platforms: provider adapters and routing, prepaid usage wallets.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "team-workflow",
+      "source": "./plugins/team-workflow",
+      "description": "Team process for AI-assisted development: strict merge request review, safe production access, human writing style.",
+      "version": "0.1.0"
+    }
+  ]
+}

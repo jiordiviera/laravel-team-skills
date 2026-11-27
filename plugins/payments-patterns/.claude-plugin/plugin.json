@@ -1,0 +1,11 @@
+{
+  "name": "payments-patterns",
+  "description": "Patterns for payment platforms: provider adapters and routing, prepaid usage wallets.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jiordi Kengne",
+    "url": "https://github.com/jiordiviera"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/jiordiviera/laravel-team-skills"
+}

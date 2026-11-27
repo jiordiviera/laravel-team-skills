@@ -1,0 +1,11 @@
+{
+  "name": "laravel-security",
+  "description": "Security patterns for Laravel apps: outbound HTTP (SSRF) guard, webhook authentication, APP_KEY rotation, incident response.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jiordi Kengne",
+    "url": "https://github.com/jiordiviera"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/jiordiviera/laravel-team-skills"
+}

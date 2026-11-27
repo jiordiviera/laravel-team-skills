@@ -1,0 +1,11 @@
+{
+  "name": "laravel-ci",
+  "description": "Faster and more reliable Laravel test suites in CI: boot trimming, seed once per worker, sharding, coverage merge, test database preparation.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jiordi Kengne",
+    "url": "https://github.com/jiordiviera"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/jiordiviera/laravel-team-skills"
+}
